@@ -7,13 +7,13 @@ brew tap nativetactics/tap
 brew install --cask nativetactics/tap/native-tactics
 ```
 
-The repositories are private for now, so Homebrew needs a GitHub token with access to them:
+The app uses ad-hoc signing. If macOS blocks the first launch, run:
 
 ```sh
-export HOMEBREW_GITHUB_API_TOKEN=...
-brew tap nativetactics/tap
-brew install --cask nativetactics/tap/native-tactics
+xattr -cr "/Applications/Native Tactics.app"
 ```
+
+Update later with `brew upgrade --cask native-tactics`.
 
 `brew uninstall --zap` does not delete `~/Library/Application Support/NativeTactics` (or legacy `SwitchToMac`), where encrypted keys and the local library live.
 
@@ -26,12 +26,12 @@ brew tap nativetactics/tap
 brew install --cask nativetactics/tap/native-tactics
 ```
 
-Репозитории пока приватные, поэтому Homebrew нужен токен GitHub с доступом к ним:
+Подпись у приложения локальная (ad-hoc). Если macOS заблокирует первый запуск, выполните:
 
 ```sh
-export HOMEBREW_GITHUB_API_TOKEN=...
-brew tap nativetactics/tap
-brew install --cask nativetactics/tap/native-tactics
+xattr -cr "/Applications/Native Tactics.app"
 ```
+
+Обновление: `brew upgrade --cask native-tactics`.
 
 `brew uninstall --zap` не удаляет `~/Library/Application Support/NativeTactics` (и прежнюю `SwitchToMac`), где лежат зашифрованные ключи и локальная библиотека.
