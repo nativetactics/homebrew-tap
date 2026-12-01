@@ -1,8 +1,8 @@
 cask "native-tactics" do
   version "0.4.15"
-  sha256 "7a7c4ad316a67434ce5f8e23f6cee7effaf5bb0a142452e8c8309e8875035e6f"
+  sha256 "de1d81bf4ab45d90d932c44a1510bb338b2f3e6233f5ed690166ecb0361c6fcd"
 
-  url "https://github.com/nativetactics/native-tactics/releases/download/v#{version}/Native-Tactics-#{version}.zip"
+  url "https://github.com/nativetactics/native-tactics/releases/download/v#{version}/Native-Tactics-v#{version}.zip"
   name "Native Tactics"
   desc "Wizard that builds a native app from a game dump you already own"
   homepage "https://github.com/nativetactics/native-tactics"
