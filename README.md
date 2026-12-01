@@ -2,6 +2,8 @@
 
 **EN.** Homebrew tap for [Native Tactics](https://github.com/nativetactics/native-tactics).
 
+Homebrew will install the launcher on macOS 14 (Sonoma) or later. Building and playing game apps requires macOS 26 or later (Metal 4). nxnative builds also need macOS 26.6+ and Xcode 27.2.
+
 ```sh
 brew tap nativetactics/tap
 brew install --cask nativetactics/tap/native-tactics
@@ -20,6 +22,8 @@ Update later with `brew upgrade --cask native-tactics`.
 ---
 
 **RU.** Репозиторий формул Homebrew для [Native Tactics](https://github.com/nativetactics/native-tactics).
+
+Homebrew ставит лаунчер на macOS 14 (Sonoma) или новее. Сборка и запуск игр требуют macOS 26 или новее (Metal 4). Для сборки через nxnative также нужны macOS 26.6+ и Xcode 27.2.
 
 ```sh
 brew tap nativetactics/tap
