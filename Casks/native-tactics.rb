@@ -1,6 +1,6 @@
 cask "native-tactics" do
-  version "0.4.18"
-  sha256 "def9a2bce9d6261ab69445dbf61b3e5a89af6c5abd7c2c44663d1d1ac3950a8f"
+  version "0.4.19"
+  sha256 "3257a40dd544f8772b10a319a41599f3e71c5e9112de0596085b472fe31765f5"
 
   url "https://github.com/nativetactics/native-tactics/releases/download/v#{version}/Native-Tactics-v#{version}.zip"
   name "Native Tactics"
