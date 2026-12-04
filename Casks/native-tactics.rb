@@ -7,6 +7,7 @@ cask "native-tactics" do
   desc "Wizard that builds a native app from a game dump you already own"
   homepage "https://github.com/nativetactics/native-tactics"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Native Tactics.app"
