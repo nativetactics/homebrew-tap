@@ -12,8 +12,5 @@ cask "native-tactics" do
 
   app "Native Tactics.app"
 
-  zap trash: [
-    "~/Library/Preferences/local.nativetactics.plist",
-    "~/Library/Preferences/local.switchtomac.plist",
-  ]
+  zap trash: "~/Library/Preferences/local.nativetactics.plist"
 end
