@@ -17,7 +17,7 @@ xattr -cr "/Applications/Native Tactics.app"
 
 Update later with `brew upgrade --cask native-tactics`.
 
-`brew uninstall --zap` does not delete `~/Library/Application Support/NativeTactics` (or legacy `SwitchToMac`), where encrypted keys and the local library live.
+`brew uninstall --zap` does not delete `~/Library/Application Support/NativeTactics` (or the support folder from older versions), where encrypted keys and the local library live.
 
 ---
 
@@ -38,4 +38,4 @@ xattr -cr "/Applications/Native Tactics.app"
 
 Обновление: `brew upgrade --cask native-tactics`.
 
-`brew uninstall --zap` не удаляет `~/Library/Application Support/NativeTactics` (и прежнюю `SwitchToMac`), где лежат зашифрованные ключи и локальная библиотека.
+`brew uninstall --zap` не удаляет `~/Library/Application Support/NativeTactics` (и папку поддержки из прежних версий), где лежат зашифрованные ключи и локальная библиотека.
